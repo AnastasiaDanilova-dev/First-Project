@@ -1,0 +1,448 @@
+*
+    font-family: "Montserrat", sans-serif
+    scroll-behavior: smooth
+
+
+.promo
+    background: url(../images/main_promo1.jpg) center center/cover no-repeat
+    height: 100vh
+    padding-top: 1px
+    .dark_back
+        height: 90px
+        width: 100%
+        background-color: rgba(0,0,0,.4)
+        position: fixed
+        transition: opacity 0.5s ease
+        opacity: 1
+    &_content
+        margin-top: 190px 
+
+.menu
+    display: flex
+    justify-content: space-between
+    align-items: center
+    padding: 18px 10px
+    list-style-type: none
+    position: fixed
+    top: 0
+    width: 85%
+    z-index: 1000
+
+    .logo_galaxy 
+        width: 55px
+
+    &_link
+        color: aliceblue
+        text-decoration: none
+
+    &_button
+        border: none
+        background-color: transparent
+        display: none
+
+    &_item
+        position: relative
+
+    &_item:before
+        content: ""
+        display: block
+        height: 1px
+        background-color: aliceblue
+        border-radius: 15px
+        width: 100%
+        position: absolute
+        bottom: 0
+        transform: scaleX(0)
+        transition: all 0.5s ease
+
+    &_item:hover:before 
+        transform: scaleX(1)
+
+
+    .user
+        width: 45px
+        background-color: transparent
+        border: none
+    .form-overlay 
+        display: none
+        position: fixed
+        top: 0
+        left: 0
+        width: 100%
+        height: 100%
+        background-color: rgba(0, 0, 0, 1)
+        justify-content: center
+        align-items: center
+        z-index: 1000
+
+        .form-container 
+            color: aliceblue
+            padding: 20px
+            max-width: 700px
+            text-align: center
+
+        .under_form2
+            display: flex
+            align-items: center
+            justify-content: center
+            .logo_galaxy_form
+                width: 55px
+                margin-bottom: 1rem
+        .under_form
+            font-weight: 600
+            font-size: 50px
+        .under_form_galaxy
+            font-weight: 600
+            font-size: 70px
+            margin-left: 20px
+        .form-container input
+            width: 55%
+            padding: 10px
+            margin: 10px 0
+            border-bottom: 1px solid aliceblue
+        
+        .btn 
+            margin-top: 50px
+            color: aliceblue
+            font-size: 16px
+            padding: 15px
+            width: 55%
+            border-radius: 40px
+            border: none
+            background-color: #af27ca
+            text-align: center
+            text-decoration: none
+            transition: all 0.6s
+            font-weight: 600
+            &:hover
+                background-color: #eaa5f8
+
+
+        .forget_pass
+            margin-top: 20px
+            color: #af27ca
+            cursor: pointer
+
+
+h1
+    color: aliceblue
+    font-size: 100px
+
+.welcome_text
+    color: aliceblue
+    margin-top: 20px
+    width: 60%
+
+
+.start_now
+    background-color: transparent
+    border: solid white 2px
+    text-align: center
+    text-decoration: none
+    color: aliceblue
+    border-radius: 40px
+    transition: all 0.6s
+    margin-top: 8px
+    width: 250px
+    padding: 10px
+
+    &:hover
+        border-color: rgb(65, 10, 76)
+        color: rgb(65, 10, 76)
+
+.form
+    display: none
+    position: fixed
+    height: 350px
+    width: 30%
+    backdrop-filter: blur(15px)
+    border: 0.1px solid aliceblue
+    justify-content: center
+    z-index: 1
+    top: 50%
+    left: 50%
+    transform: translate(-50%, -50%)
+
+    .form-container
+        display: flex
+        flex-direction: column
+        align-items: center
+
+
+    .btn
+        margin-top: 40px
+        background: linear-gradient(to bottom right, rgb(92, 16, 95), rgb(170, 33, 163))
+        color: aliceblue
+        border: none
+        width: 70%
+
+
+.form-container input[type=text]
+    background-color: transparent
+    border: none
+    border-bottom: 1px solid aliceblue
+    outline: none
+    margin: 40px 10px 10px 10px
+    width: 80%
+
+
+.text_color
+    color: #451151
+    font-size: 30px
+    margin-top: 20px
+    text-align: center
+        
+
+.second_section
+    min-height: 100vh
+    background: linear-gradient(to right, black, rgba(0, 0, 0, 0)), url(../images/fitness_photo.jpg) center center/cover no-repeat
+    overflow: hidden
+
+.circle
+    width: 15px
+    margin-right: 3px
+
+.about_us1
+    color: aliceblue
+    font-size: 50px
+    margin-top: 50px
+    font-weight: 600  
+.about_us
+    color: aliceblue
+    width: 70%
+    margin-top: 50px
+
+.subscription
+    background-color: black
+    min-height: 100vh
+    overflow: hidden
+
+    
+    .title_sub
+        color: aliceblue
+        font-size: 50px
+        margin: 50px 0 0 20px
+        font-weight: 600
+
+
+    .subs_wrapper
+        display: flex
+        justify-content: space-between
+        align-items: center
+        padding: 10px
+        margin: 35px 0 35px 0
+
+        .subs_item
+            background-color: rgb(237, 229, 237)
+            width: 330px
+            min-height: 450px
+            border-radius: 30px
+            margin: 20px 20px 0 20px
+            box-shadow: 0 0 10px #af27ca, 0 0 10px #af27ca, 0 0 30px #af27ca
+
+            .form-overlay 
+                display: none
+                position: fixed
+                top: 0
+                left: 0
+                width: 100%
+                height: 100%
+                background-color: rgba(0, 0, 0, 1)
+                justify-content: center
+                align-items: center
+                z-index: 1000
+
+                .form-container 
+                    color: aliceblue
+                    padding: 20px
+                    max-width: 700px
+                    text-align: center
+
+                .under_form2
+                    display: flex
+                    align-items: center
+                    justify-content: center
+                    .logo_galaxy_form
+                        width: 45px
+                        margin-bottom: 1rem
+                .under_form
+                    font-weight: 600
+                    font-size: 40px
+                .under_form_galaxy
+                    font-weight: 600
+                    font-size: 60px
+                    margin-left: 20px
+                .form-container input
+                    width: 55%
+                    padding: 10px
+                    margin: 10px 0
+                    border-bottom: 1px solid aliceblue
+                .cost 
+                    margin: 20px 0
+                    font-size: 20px
+                    color: aliceblue
+                .btn 
+                    margin-top: 1px
+                    color: aliceblue
+                    font-size: 16px
+                    padding: 15px
+                    width: 55%
+                    border-radius: 40px
+                    border: none
+                    background-color: #af27ca
+                    text-align: center
+                    text-decoration: none
+                    transition: all 0.6s
+                    font-weight: 600
+                    &:hover
+                        background-color: #eaa5f8
+                .back_to_choice
+                    background-color: transparent
+                    margin-top: 20px
+                    color: #af27ca
+                    border: none
+            .choice
+                font-size: 16px
+                padding: 10px
+                width: 45%
+                border-radius: 40px
+                border: none
+                background-color: #af27ca
+                text-align: center
+                text-decoration: none
+                transition: all 0.6s
+                font-weight: 600
+                &:hover
+                    background-color: #eaa5f8
+
+            .amount_of_months
+                margin-top: 20px
+                padding: 20px
+                font-size: 26px
+                font-weight: 700
+            .descr
+                margin: 20px 0 20px 20px
+                font-size: 15px 
+                font-weight: 500
+
+                .galka
+                    width: 10px
+            .color-bar 
+                background-color: #af27ca 
+                height: 0.5px
+                width: 100%
+                margin-top: 50px
+
+            .price_and_button
+                font-weight: 700
+                margin: 35px 20px 0 20px
+                display: flex
+                font-size: 26px
+                justify-content: space-between
+
+.services
+    background-color: rgb(38, 8, 47)
+    min-height: 100vh
+    overflow: hidden
+    .title_sub
+        color: aliceblue
+        font-size: 50px
+        margin: 50px 0 0 20px
+        font-weight: 600
+    &_wrapper
+        display: flex
+        justify-content: space-between
+        align-items: center
+        flex-wrap: wrap
+        margin-top: 35px
+        .services_item
+            width: 330px
+            min-height: 500px
+            border-radius: 50px
+            margin: 20px 20px 0 20px
+            .services_ima
+                padding: 5px
+                height: 330px
+                width: 330px
+                border-radius: 50px
+
+            .services_descrp
+                color: aliceblue
+                margin-top: 10px
+                padding: 20px
+                font-size: 22px
+                font-weight: 700
+            .more
+                margin-top: 20px
+                font-size: 16px
+                padding: 10px
+                width: 45%
+                border-radius: 40px
+                border: none
+                background-color: #af27ca
+                text-align: center
+                text-decoration: none
+                transition: all 0.6s
+                font-weight: 600
+                &:hover
+                    background-color: #eaa5f8
+
+.footer
+    background: #000
+    padding: 10px 0px
+    text-align: center
+    .row
+        width: 100%
+        color: gray
+        font-size: 0.8em
+
+    .row a
+        text-decoration: none
+        color: gray
+  
+    .row ul
+        width: 100%
+        margin-top: 20px
+    .row ul li
+        display: inline-block
+        margin: 0px 30px
+    
+
+@media (max-width: 1200px)
+    .subs_wrapper 
+        flex-direction: column
+    .subs_item
+        margin-top: 20px
+        
+@media (max-width: 768px)
+    h1
+        font-size: 50px
+    .menu
+        position: relative
+        &_button
+            display: block
+        
+        .menu_item, .menu_item_number
+            display: none
+        .user
+            display: none
+    .promo
+        background: url(../images/main_promo_phone.jpg) center center/cover no-repeat
+        height: 100vh
+    .dark_back
+        display: none
+    .about_us1
+        font-size: 36px
+
+
+@media (max-width: 480px)
+    h1 
+        text-align: center   
+
+    .welcome_text
+        width: 100%
+        text-align: center
+
+    .start_now
+        display: block
+        margin: 20px auto

@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Galaxy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap-reboot.min.css">
+    <link rel="stylesheet" href="css/bootstrap-grid.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <section class="promo">
+        <div class="dark_back"></div>
+        <nav>
+            <div class="container">
+                <ul class="menu">
+                    <img src="icons/galaxy.png" alt="logo" class="logo_galaxy">
+                    <li class="menu_item"><a href="#" class="menu_link">Главная</a></li>
+                    <li class="menu_item"><a href="#second_section" class="menu_link">О нас</a></li>
+                    <li class="menu_item"><a href="#subscrp_section" class="menu_link">Абонементы</a></li>
+                    <li class="menu_item"><a href="#services_section" class="menu_link">Услуги</a></li>
+                    <li class="menu_item"><a href="#trainers_section" class="menu_link">Наша команда</a></li>
+                    <li class="menu_item_number"><a href="#" class="menu_link"><b>8-xxx-xxx-xx-xx</b></a></li>
+                    <button class="menu_button">
+                        <img src="icons/dropdown.png" alt="dropdown">
+                    </button>
+                    <button class="user" onclick="ropenForm()">
+                        <img src="icons/user.png" alt="user">
+                    </button>
+                    <div id="rmyForm" class="form-overlay">
+                        <form class="form-container">
+                            <div class="under_form2">
+                                <img src="icons/galaxy.png" alt="!" class="logo_galaxy_form">
+                                <p class="under_form_galaxy">Galaxy</p>
+                            </div>
+                            <p class="under_form">сеть фитнес-клубов</p>
+                            <h2>Личный кабинет</h2>
+                            <input type="text" placeholder="Email" name="email" required>
+                            <input type="text" placeholder="Введите пароль" name="number" required>
+                            <button type="submit" class="btn">Войти</button>
+                            <p class="forget_pass">Забыли пароль?</p>
+                        </form>
+                    </div>
+                </ul>
+            </div>
+        </nav>
+        <div class="container">
+            <div class="promo_content"> 
+                <h1 class="main_text">Измени себя</h1>
+                <p class="welcome_text"><b>Galaxy</b> — это сеть фитнес-клубов, где гравитация теряет силу: тематические ивенты, бесплатные групповые занятия, dj-сеты и новейшие тренажёры.</p>
+                <button class="start_now" onclick="openForm()">
+                    Начать сейчас
+                </button>
+                <div class="form" id="myForm">
+                    <form action="#" class="form-container">
+                    <h2 class="text_color">Оставить заявку на звонок</h2>
+                    <!-- <label for="name"><b class="text_color">Имя</b></label> -->
+                    <input type="text" placeholder="Ведите ваше имя" name="name" required>
+                    <input type="text" placeholder="Введите ваш номер" name="number" required>
+                    <button type="submit" class="btn">Отправить</button>
+                    </form>
+                </div>
+                <script src="js/number_form.js"></script>
+            </div>
+        </div>
+    </section> 
+    <section class="second_section" id="second_section">
+        <div class="container">
+            <p class="about_us1">Преимущества</p>
+            <p class="about_us">
+                <img src="icons/circle.png" class="circle" alt="o">Во всех клубах Galaxy оборудование от лидеров индустрии - Matrix. Данным оборудованием оснащены тренировочные базы лучших спортивных команд мира по футболу, хоккею, баскетболу, американскому футболу и другим видам спорта. <br><br>
+                <img src="icons/circle.png" class="circle" alt="o">Каждый день в Galaxy проходят открытые тренировки: тренер бесплатно показывает всем желающим, как тренироваться эффективно и безопасно. <br><br>
+                <img src="icons/circle.png" class="circle" alt="o">В наших фитнес-клубах после тяжелых тренеровок вы можете сразу насладиться качественным отдыхом. После тренировки можно выпить чашку кофе в баре, перекусить и поиграть в приставку. <br><br>
+                <img src="icons/circle.png" class="circle" alt="o">Оформить подписку на Galaxy так же легко, как на Яндекс Музыку. Достаточно зарегистрироваться на сайте и привязать банковскую карту, деньги будут автоматически списываться раз в установленный срок. Отменить подписку можно в любой момент. <br><br>
+                <img src="icons/circle.png" class="circle" alt="o">Получай скидку за каждого приведенного друга. Друзьям она тоже перепадёт благодаря твоему персональному промокоду!
+            </p>
+        </div>
+    </section> 
+    <section class="subscription" id="subscrp_section">
+        <div class="container">
+            <p class="title_sub">Абонементы</p>
+           <div class="subs_wrapper">
+                <div class="subs_item">
+                    <div class="amount_of_months">
+                        3 месяца
+                    </div>
+                    <div class="descr">
+                        Одна персональная тренировка
+                        <img src="icons/galka.png" alt="!" class="galka">
+                        <br><br>
+                        Круглосуточный доступ
+                        <img src="icons/galka.png" alt="!" class="galka">
+                        <br><br>
+                        Бесплатная заморозка на 7 дней
+                        <img src="icons/galka.png" alt="!" class="galka">
+                        <br><br>
+                        Доступ во все клубы сети
+                        <img src="icons/galka.png" alt="!" class="galka">
+                    </div>
+                    <div class="color-bar"></div>
+                    <div class="price_and_button">
+                        5990
+                        <button class="choice" onclick="r1openForm()">Выбрать</button>
+                    </div>
+                    <div id="r1myForm" class="form-overlay">
+                        <form class="form-container">
+                            <div class="under_form2">
+                                <img src="icons/galaxy.png" alt="!" class="logo_galaxy_form">
+                                <p class="under_form_galaxy">Galaxy</p>
+                            </div>
+                            <p class="under_form">сеть фитнес-клубов</p>
+                            <h2>Оплата онлайн</h2>
+                            <input type="text" placeholder="Номер карты" name="cardnumber" required>
+                            <input type="text" placeholder="Срок действия (MM/YY)" name="expiry" required>
+                            <input type="text" placeholder="CVV" name="cvv" required>
+                            <input type="text" placeholder="Email" name="email" required>
+                            <p class="cost">Итого: <strong>5990</strong>р за <strong>3 месяца</strong></p>
+                            <button type="submit" class="btn">Оплатить</button><br>
+                            <button type="button" class="back_to_choice" onclick="r1closeForm()">Вернуться к выбору</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="subs_item">
+                    <div class="amount_of_months">
+                        6 месяцев
+                    </div>
+                    <div class="descr">
+                        Три персональных тренировки
+                        <img src="icons/galka.png" alt="!" class="galka">
+                        <br><br>
+                        Круглосуточный доступ
+                        <img src="icons/galka.png" alt="!" class="galka">
+                        <br><br>
+                        Бесплатная заморозка на 14 дней
+                        <img src="icons/galka.png" alt="!" class="galka">
+                        <br><br>
+                        Доступ во все клубы сети
+                        <img src="icons/galka.png" alt="!" class="galka">
+                    </div>
+                    <div class="color-bar"></div>
+                    <div class="price_and_button">
+                        9990
+                        <button class="choice">Выбрать</button>
+                    </div>
+                </div>
+                <div class="subs_item">
+                    <div class="amount_of_months">
+                        12 месяцев
+                    </div>
+                    <div class="descr">
+                    Девять персональных тренировок
+                    <img src="icons/galka.png" alt="!" class="galka">
+                    <br><br>
+                    Круглосуточный доступ
+                    <img src="icons/galka.png" alt="!" class="galka">
+                    <br><br>
+                    Бесплатная заморозка на 28 дней
+                    <img src="icons/galka.png" alt="!" class="galka">
+                    <br><br>
+                    Доступ во все клубы сети
+                    <img src="icons/galka.png" alt="!" class="galka">
+                    </div>
+                    <div class="color-bar"></div>
+                    <div class="price_and_button">
+                        18990
+                        <button class="choice">Выбрать</button>
+                </div>
+            </div>
+           </div> 
+        </div>
+    </section>
+    <section class="services">
+        <div class="container" id="services_section">
+            <p class="title_sub">Наши услуги</p>
+            <div class="services_wrapper">
+                <div class="services_item">
+                    <div>
+                        <img src="images/open_trains.jpg" alt="!" class="services_ima">
+                    </div>
+                    <div class="services_descrp">
+                        Открытые тренировки<br>
+                        <button class="more">Подробнее</button>
+                    </div>
+                </div>
+                <div class="services_item">
+                    <div>
+                        <img src="images/train_center.jpg" alt="!" class="services_ima">
+                    </div>
+                    <div class="services_descrp">
+                        Тренажёрный зал<br>
+                        <button class="more">Подробнее</button>
+                    </div>
+                </div>
+                <div class="services_item">
+                    <div>
+                        <img src="images/extra_train.jpg" alt="!" class="services_ima">
+                    </div>
+                    <div class="services_descrp">
+                        Дополнительные секции<br>
+                        <button class="more">Подробнее</button>
+                    </div>
+                </div>
+                <div class="services_item">
+                    <div>
+                        <img src="images/coop_train.jpg" alt="!" class="services_ima">
+                    </div>
+                    <div class="services_descrp">
+                        Групповые программы<br>
+                        <button class="more">Подробнее</button>
+                    </div>
+                </div>
+                <div class="services_item">
+                    <div>
+                        <img src="images/sportbar.jpg" alt="!" class="services_ima">
+                    </div>
+                    <div class="services_descrp">
+                        Спортивный бар<br>
+                        <button class="more">Подробнее</button>
+                    </div>
+                </div>
+                <div class="services_item">
+                    <div>
+                        <img src="images/free_zone.webp" alt="!" class="services_ima">
+                    </div>
+                    <div class="services_descrp">
+                        Зона отдыха<br>
+                        <button class="more">Подробнее</button></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="trainer">
+        <div class="container" id="trainers_section">
+
+        </div>
+    </section>
+<footer>
+    <div class="footer">
+        <div class="row">
+            <ul>
+                <li><a href="#">Свяжитесь с нами</a></li>
+                <li><a href="#">Договор оферты</a></li>
+                <li><a href="#">Политика конфиденциальности</a></li>
+                <li><a href="#">Пользовательское соглашение</a></li>
+            </ul>
+        </div>
+        <div class="row">
+            © 2024 Galaxy
+        </div>
+    </div>   
+</footer>
+</body>
+</html>
